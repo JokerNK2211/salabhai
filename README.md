@@ -53,4 +53,8 @@ Install it from the [Microsoft Store](https://apps.microsoft.com/detail/9N56TD91
 
 Source code: [MIT](LICENSE). Third-party components bundled in the Store package (AutoHotkey — GPL-2.0, Noto Sans Thai — SIL OFL 1.1, PyThaiNLP word list — CC0) keep their own licenses; see [Store/NOTICE.txt](Store/NOTICE.txt).
 
+**ชื่อและไอคอน:** ชื่อ "สลับให้" (Salabhai) และไอคอนของแอป ไม่อยู่ภายใต้สัญญาอนุญาต MIT ห้ามนำไปใช้ในแอปหรือผลงานอื่น หากนำโค้ดไปพัฒนาต่อ กรุณาใช้ชื่อและไอคอนของคุณเอง
+
+**Name and icon:** The name "สลับให้" (Salabhai) and the app icon are not covered by the MIT License and may not be used in other apps or works. If you build on this code, please use your own name and icon.
+
 Privacy policy: https://claude.ai/artifact/QgKjdRmAwWemToKXUwgD8U · Contact: salabhai.app@gmail.com
