@@ -1,0 +1,94 @@
+คัดลอกไปวางใน Partner Center > Store listings (ทำทั้งภาษาไทยและอังกฤษ)
+=====================================================================
+
+===== ภาษาไทย (Thai) =====
+
+[ชื่อแอป / Product name]
+สลับให้
+
+[คำอธิบายสั้น / Short description]  (ไม่เกิน 1,000 ตัวอักษร)
+ลืมเปลี่ยนภาษาตอนพิมพ์? สลับให้ จับได้ทันที แล้วเปลี่ยนข้อความเป็นภาษาที่ตั้งใจด้วยคลิกเดียว ไม่ต้องลบพิมพ์ใหม่
+
+[คำอธิบาย / Description]
+พิมพ์ "สวัสดีครับ" แต่ออกมาเป็น l;ylfu8iy[ ? หรือพิมพ์ hello แต่กลายเป็น ้ำสสน ?
+
+สลับให้ คอยดูคำที่คุณเพิ่งพิมพ์ ถ้าดูเหมือนลืมเปลี่ยนแป้นพิมพ์ จะมีกล่องเล็กๆ เด้งขึ้นใต้ข้อความ บอกคำที่ถูกต้องให้ คลิกคำสีเขียวหรือกด Ctrl+Space ข้อความจะถูกแก้และแป้นพิมพ์จะสลับให้ทันที พิมพ์ต่อได้เลย
+
+• ใช้ได้ทุกโปรแกรม: LINE, Chrome, Edge, Word, Excel, Outlook ฯลฯ
+• เช็กกับพจนานุกรมทั้งไทยและอังกฤษ คำที่พิมพ์ถูกอยู่แล้วจะไม่ถูกรบกวน
+• กดซ้ำเพื่อเลิกทำได้ กด Esc เพื่อบอกว่าไม่ต้องเปลี่ยน แล้วแอปจะจำไว้
+• เลือกได้ว่าจะให้ถามก่อน หรือแก้ให้อัตโนมัติเมื่อเว้นวรรค
+• รองรับแป้นไทยเกษมณี (ค่าเริ่มต้นของ Windows)
+
+ความเป็นส่วนตัว: ทำงานในเครื่องทั้งหมด ไม่ส่งสิ่งที่คุณพิมพ์ออกไปไหน ไม่บันทึกประวัติการพิมพ์ และไม่ตรวจในช่องรหัสผ่าน
+
+[ฟีเจอร์ / Product features]  (ใส่ทีละบรรทัด)
+แก้ข้อความที่พิมพ์ผิดภาษา ไทย ↔ อังกฤษ โดยไม่ต้องพิมพ์ใหม่
+กล่องข้อเสนอขึ้นใต้ข้อความ คลิกคำที่ถูกเพื่อเปลี่ยน
+Ctrl+Space เปลี่ยน / กดซ้ำเพื่อเลิกทำ
+สลับแป้นพิมพ์ให้อัตโนมัติหลังแก้
+เช็กกับพจนานุกรมไทยและอังกฤษ
+ทำงานในเครื่อง ไม่ส่งข้อมูลออก
+
+[คำค้น / Search terms]  (สูงสุด 7 คำ)
+เปลี่ยนภาษา
+พิมพ์ผิดภาษา
+แป้นพิมพ์ไทย
+Thai keyboard
+keyboard layout
+language switcher
+typing
+
+
+===== English =====
+
+[Product name]
+Salabhai – Thai/English Layout Fixer
+
+[Short description]
+Forgot to switch your keyboard language? Salabhai spots it and converts the text to the language you meant with one click — no retyping.
+
+[Description]
+Typed "สวัสดีครับ" but got l;ylfu8iy[? Typed hello but got ้ำสสน?
+
+Salabhai watches the word you just typed. When it looks like you forgot to switch between Thai and English, a small box appears under your text showing the right word. Click the green word or press Ctrl+Space: the text is fixed and your keyboard layout switches, so you can keep typing.
+
+• Works in every app: LINE, Chrome, Edge, Word, Excel, Outlook and more
+• Checks Thai and English dictionaries, so correctly typed words are left alone
+• Press again to undo; press Esc to skip and it remembers
+• Ask first, or fix automatically when you press space
+• Supports the Thai Kedmanee layout (Windows default)
+
+Privacy: everything runs on your PC. Nothing you type is sent anywhere or saved, and password fields are never checked.
+
+[Product features]
+Fix text typed in the wrong layout (Thai ↔ English) without retyping
+Suggestion appears under your text; click the right word to replace
+Ctrl+Space to convert, press again to undo
+Switches your keyboard layout for you
+Checks Thai and English dictionaries
+Runs locally; no data leaves your PC
+
+[Search terms]
+Thai keyboard
+keyboard layout
+language switcher
+wrong layout
+Thai English
+typing
+Kedmanee
+
+
+===== ค่าอื่นๆ ใน Partner Center =====
+Privacy policy URL:     ลิงก์หน้า "นโยบายความเป็นส่วนตัว สลับให้" (ต้องตั้งแชร์เป็นสาธารณะก่อน)
+Category:               Productivity  (หมวดย่อย: —)
+Pricing:                Free  (หรือกำหนดราคาเอง)
+Store logo 1:1:         Store-icon-300x300.png
+Screenshots:            ถ่ายเองจากหน้าจอจริง อย่างน้อย 1 ภาพ ขนาด 1366×768 ขึ้นไป
+                        แนะนำ: (1) กล่องข้อเสนอใน LINE/Chrome (2) เมนูที่ไอคอนมุมขวาล่าง
+Age rating:             ตอบแบบสอบถาม IARC — แอปไม่มีเนื้อหาผู้ใหญ่ ไม่มีแชท ไม่เก็บข้อมูลผู้ใช้ → ได้เรต 3+
+Notes for certification (ช่องหมายเหตุถึงผู้ตรวจ):
+    This app uses a low-level keyboard hook (via AutoHotkey) to read the word currently being typed
+    and suggest a Thai/English layout conversion. All processing is local; no keystrokes are stored
+    or transmitted. Password fields are excluded. The app runs from the system tray; right-click the
+    tray icon for settings. Ctrl+Space applies a suggestion.

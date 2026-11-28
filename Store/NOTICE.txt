@@ -1,0 +1,15 @@
+สลับให้ (Salabhai) — Third-party components / ส่วนประกอบจากโครงการอื่น
+
+1. AutoHotkey v2 (Salabhai.exe)
+   https://www.autohotkey.com — GNU General Public License v2 (see AutoHotkey-license.txt)
+   Source code: https://github.com/AutoHotkey/AutoHotkey
+   The app's own source code is Salabhai.ahk, included in this package.
+
+2. Noto Sans Thai font (NotoSansThai.ttf)
+   https://fonts.google.com/noto/specimen/Noto+Sans+Thai — SIL Open Font License 1.1 (see NotoSansThai-OFL.txt)
+
+3. Thai word list (words_th.txt)
+   PyThaiNLP project — https://github.com/PyThaiNLP/pythainlp
+   Creative Commons Zero 1.0 Universal (CC0 1.0) Public Domain Dedication
+
+4. English spelling is checked with the Windows Spell Checking API on the user's PC.
