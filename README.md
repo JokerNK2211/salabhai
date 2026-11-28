@@ -57,4 +57,4 @@ Source code: [MIT](LICENSE). Third-party components bundled in the Store package
 
 **Name and icon:** The name "สลับให้" (Salabhai) and the app icon are not covered by the MIT License and may not be used in other apps or works. If you build on this code, please use your own name and icon.
 
-Privacy policy: https://claude.ai/artifact/QgKjdRmAwWemToKXUwgD8U · Contact: salabhai.app@gmail.com
+Privacy policy: [PRIVACY.md](PRIVACY.md) · Contact: salabhai.app@gmail.com
